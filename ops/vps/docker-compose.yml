@@ -237,7 +237,7 @@ services:
     <<: *restart
     profiles: [studio]
     container_name: supabase_meta_rheinwerk
-    image: supabase/postgres-meta:v0.100.1
+    image: supabase/postgres-meta:v1.1.0
     mem_limit: 256m
     depends_on:
       db:
