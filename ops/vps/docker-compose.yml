@@ -87,7 +87,7 @@ services:
   auth:
     <<: *restart
     container_name: supabase_auth_rheinwerk
-    image: supabase/gotrue:v2.199.0
+    image: supabase/gotrue:v2.200.0
     mem_limit: 256m
     depends_on:
       db:
@@ -169,7 +169,7 @@ services:
   storage:
     <<: *restart
     container_name: supabase_storage_rheinwerk
-    image: supabase/storage-api:v1.109.0
+    image: supabase/storage-api:v1.112.8
     mem_limit: 384m
     depends_on:
       db:
@@ -207,7 +207,7 @@ services:
     <<: *restart
     profiles: [studio]
     container_name: supabase_studio_rheinwerk
-    image: supabase/studio:2026.12.07-sha-9140cc7
+    image: supabase/studio:2026.12.14-sha-342e6e2
     mem_limit: 512m
     depends_on: [meta]
     ports:
@@ -279,7 +279,7 @@ services:
   cloudflared:
     <<: *restart
     container_name: rheinwerk-cloudflared
-    image: cloudflare/cloudflared:2026.12.0
+    image: cloudflare/cloudflared:2026.12.2
     mem_limit: 128m
     command: ["tunnel", "--no-autoupdate", "run"]
     environment:
