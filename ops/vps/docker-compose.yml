@@ -169,7 +169,7 @@ services:
   storage:
     <<: *restart
     container_name: supabase_storage_rheinwerk
-    image: supabase/storage-api:v1.112.8
+    image: supabase/storage-api:v1.112.46
     mem_limit: 384m
     depends_on:
       db:
@@ -207,7 +207,7 @@ services:
     <<: *restart
     profiles: [studio]
     container_name: supabase_studio_rheinwerk
-    image: supabase/studio:2026.12.14-sha-342e6e2
+    image: supabase/studio:2026.12.21-sha-0ceff90
     mem_limit: 512m
     depends_on: [meta]
     ports:
